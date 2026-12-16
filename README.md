@@ -18,7 +18,7 @@ Andrej Karpathy's June 2025 formulation is the one that stuck: filling the windo
 This list is organized by the **six operations** that choice breaks into. It is not a dump of the 1,400+ papers in the Mei et al. survey. For that map, use the survey's companion list (see Related Lists). Every entry here is kept because it changes a design decision.
 
 <div align="center">
-  <img src="assets/taxonomy.svg" width="880" alt="Six operations: assemble, compress, offload, remember, retrieve, describe tools"><br>
+  <img src="assets/taxonomy.png" width="880" alt="Six operations: assemble, compress, offload, remember, retrieve, describe tools"><br>
 </div>
 <br>
 

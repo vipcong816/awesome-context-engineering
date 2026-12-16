@@ -34,7 +34,7 @@
   <rect x="332" y="208" width="296" height="112" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.6"/>
   <text x="348" y="236" font-size="16" font-weight="700" fill="#0f766e">5. Retrieve</text>
   <text x="348" y="260" font-size="13" fill="#134e4a">Inject outside evidence at the step</text>
-  <text x="348" y="280" font-size="13" fill="#134e4a">that needs it  not the whole corpus.</text>
+  <text x="348" y="280" font-size="13" fill="#134e4a">that needs it  -  not the whole corpus.</text>
   <text x="348" y="304" font-size="12" font-style="italic" fill="#14b8a6">When, what, and where it is placed.</text>
 
   <rect x="640" y="208" width="296" height="112" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="1.6"/>
@@ -46,6 +46,6 @@
   <!-- bottom bar -->
   <rect x="24" y="344" width="912" height="100" rx="12" fill="#111827"/>
   <text x="48" y="376" font-size="14" font-weight="700" fill="#ffffff">Rule of thumb</text>
-  <text x="48" y="402" font-size="13" fill="#e5e7eb">Need the exact string later (path, id, error)  offload it. Need only the gist  compress it.</text>
+  <text x="48" y="402" font-size="13" fill="#e5e7eb">Need the exact string later (path, id, error)  -  offload it. Need only the gist  -  compress it.</text>
   <text x="48" y="424" font-size="13" fill="#e5e7eb">A summary tuned to the current question is not a memory of the trajectory.</text>
 </svg>
