@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="468" viewBox="0 0 960 468" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="960" height="468" rx="14" fill="#f8fafc"/>
+
+  <text x="480" y="36" text-anchor="middle" font-size="18" font-weight="700" fill="#111827">Six operations that decide the next context window</text>
+  <text x="480" y="58" text-anchor="middle" font-size="13" fill="#4b5563">Everything outside the window is cheap. Tokens inside it spend the attention budget.</text>
+
+  <!-- row 1 -->
+  <rect x="24" y="80" width="296" height="112" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="40" y="108" font-size="16" font-weight="700" fill="#1d4ed8">1. Assemble</text>
+  <text x="40" y="132" font-size="13" fill="#1e3a8a">Choose and order this step's tokens:</text>
+  <text x="40" y="152" font-size="13" fill="#1e3a8a">instructions, examples, tools, history.</text>
+  <text x="40" y="176" font-size="12" font-style="italic" fill="#3b82f6">Wrong order hides evidence in the middle.</text>
+
+  <rect x="332" y="80" width="296" height="112" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+  <text x="348" y="108" font-size="16" font-weight="700" fill="#6d28d9">2. Compress</text>
+  <text x="348" y="132" font-size="13" fill="#4c1d95">Shrink tokens that stay in the window.</text>
+  <text x="348" y="152" font-size="13" fill="#4c1d95">Prune, summarize, or compact.</text>
+  <text x="348" y="176" font-size="12" font-style="italic" fill="#8b5cf6">Lossy. Exact ids often do not survive.</text>
+
+  <rect x="640" y="80" width="296" height="112" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+  <text x="656" y="108" font-size="16" font-weight="700" fill="#b45309">3. Offload</text>
+  <text x="656" y="132" font-size="13" fill="#78350f">Move bulk state out. Leave a handle:</text>
+  <text x="656" y="152" font-size="13" fill="#78350f">path, id, query, or sub-agent summary.</text>
+  <text x="656" y="176" font-size="12" font-style="italic" fill="#d97706">Recoverable. Not the same as KV offload.</text>
+
+  <!-- row 2 -->
+  <rect x="24" y="208" width="296" height="112" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+  <text x="40" y="236" font-size="16" font-weight="700" fill="#047857">4. Remember</text>
+  <text x="40" y="260" font-size="13" fill="#064e3b">Persist facts past this session, then</text>
+  <text x="40" y="280" font-size="13" fill="#064e3b">select a slice back into the window.</text>
+  <text x="40" y="304" font-size="12" font-style="italic" fill="#10b981">Memory is a store. The window is a use.</text>
+
+  <rect x="332" y="208" width="296" height="112" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.6"/>
+  <text x="348" y="236" font-size="16" font-weight="700" fill="#0f766e">5. Retrieve</text>
+  <text x="348" y="260" font-size="13" fill="#134e4a">Inject outside evidence at the step</text>
+  <text x="348" y="280" font-size="13" fill="#134e4a">that needs it  not the whole corpus.</text>
+  <text x="348" y="304" font-size="12" font-style="italic" fill="#14b8a6">When, what, and where it is placed.</text>
+
+  <rect x="640" y="208" width="296" height="112" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="1.6"/>
+  <text x="656" y="236" font-size="16" font-weight="700" fill="#be123c">6. Describe tools</text>
+  <text x="656" y="260" font-size="13" fill="#881337">Names, descriptions, and schemas are</text>
+  <text x="656" y="280" font-size="13" fill="#881337">always-on context on every step.</text>
+  <text x="656" y="304" font-size="12" font-style="italic" fill="#fb7185">Wording can outweigh the real behavior.</text>
+
+  <!-- bottom bar -->
+  <rect x="24" y="344" width="912" height="100" rx="12" fill="#111827"/>
+  <text x="48" y="376" font-size="14" font-weight="700" fill="#ffffff">Rule of thumb</text>
+  <text x="48" y="402" font-size="13" fill="#e5e7eb">Need the exact string later (path, id, error)  offload it. Need only the gist  compress it.</text>
+  <text x="48" y="424" font-size="13" fill="#e5e7eb">A summary tuned to the current question is not a memory of the trajectory.</text>
+</svg>
