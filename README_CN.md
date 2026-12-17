@@ -176,6 +176,7 @@ LangChain 在 2025 年的四动词——**write / select / compress / isolate**�
 - [**microsoft/LLMLingua**](https://github.com/microsoft/LLMLingua) - LLMLingua、LongLLMLingua 与 LLMLingua-2 提示压缩。
 - [**Slipstream**](https://github.com/chenzhuofu/slipstream) - 异步的、用轨迹本身校验的压实。
 - [**LangChain 上下文工程文档**](https://docs.langchain.com/oss/python/langchain/context-engineering) - 模型上下文与工具上下文、瞬时与持久，以及摘要和工具选择中间件。
+- [**ClickHouse Loom**](https://github.com/ClickHouse/loom) - 带失效检查的记忆：提到函数或文件的经验会关联到代码索引，代码变更后读取时标记为 `moved`、`changed` 或 `missing`，于是这条记忆可以不进窗口，而不是被当作事实。自托管，多个编码 agent 通过 MCP 共享。
 
 ## 相关清单
 

@@ -175,6 +175,7 @@ Synthesized from the sources above. Each line is a design rule, not a new result
 - [**microsoft/LLMLingua**](https://github.com/microsoft/LLMLingua) - LLMLingua, LongLLMLingua, and LLMLingua-2 prompt compression.
 - [**Slipstream**](https://github.com/chenzhuofu/slipstream) - Asynchronous, trajectory-grounded compaction validation.
 - [**LangChain context engineering docs**](https://docs.langchain.com/oss/python/langchain/context-engineering) - Model context versus tool context, transient versus persistent, plus summarization and tool-selection middleware.
+- [**ClickHouse Loom**](https://github.com/ClickHouse/loom) - Remember, with a staleness check: lessons that name a function or file are linked to a code index and come back flagged `moved`, `changed` or `missing` when that code changes, so a memory read can be dropped from the window instead of trusted. Self-hosted, shared by several coding agents over MCP.
 
 ## Related lists
 
