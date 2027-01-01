@@ -124,6 +124,7 @@ LangChain 在 2025 年的四动词——**write / select / compress / isolate**�
 
 *活过这一次调用的存储。上下文工程决定其中哪一片进入窗口。上面的综述划的是这条线；下面这些系统是综述在争论的对象。*
 
+- [**Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction**](https://arxiv.org/abs/2611.10439) - arXiv（2026-11）。存一条经验之前，先决定它属于谁：某个用户与智能体的组合、某个用户、某个智能体，还是所有人，依据是谁能受益、会透露什么。五个用户、七个智能体的设置下，通过率比无记忆最多高 16 个百分点，比单一全局记忆最多高 5 个百分点。
 - [**Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory**](https://arxiv.org/abs/2504.19413) - arXiv（2025-04）。抽取、合并并检索关键事实，而不是回放整段对话；图变体（`Mem0g`）补上关系。LOCOMO 上，普通 Mem0 在单跳问题上领先（LLM 评判 67.13），`Mem0g` 在时间问题上领先（58.13），高于全文上下文、分块 RAG、MemGPT 和 A-MEM，同时交回的是紧凑事实而不是原始片段。([GitHub](https://github.com/mem0ai/mem0))
 - [**A-MEM: Agentic Memory for LLM Agents**](https://arxiv.org/abs/2502.12110) - arXiv（2025-02）。卡片盒笔记法：一条新记忆写下上下文、关键词和标签，连到旧笔记上，并允许*改写*那些旧笔记。记忆是一张会演化的网络，不是只追加的日志。在六个基础模型上做过测试。
 - [**Zep: A Temporal Knowledge Graph Architecture for Agent Memory**](https://arxiv.org/abs/2501.13956) - arXiv（2025-01）。Graphiti 存储情景（原始、无损）、实体和社区摘要，边可以随时间失效。在 MemGPT 作者自己用的 Deep Memory Retrieval 基准上超过 MemGPT（94.8% 对 93.4%）；LongMemEval 上报告最多 +18.5% 准确率，延迟降低 90%。
